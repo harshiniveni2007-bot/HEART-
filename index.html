@@ -305,7 +305,7 @@
             pts.push({ x: x * scale, y: y * scale, z });
         }
         // "I Love You" text overlay in the heart centre
-        const textPts = getOffscreenPoints('I LOVE YOU MR NANDHU', 0.42);
+        const textPts = getOffscreenPoints('I LOVE YOU', 0.42);
         for (let i = 0; i < textPts.length && i < pts.length; i++) {
             pts[i] = textPts[i];
         }
