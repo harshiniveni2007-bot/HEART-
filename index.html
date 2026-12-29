@@ -121,7 +121,7 @@
     let mWidth  = matrixCanvas.width  = window.innerWidth;
     let mHeight = matrixCanvas.height = window.innerHeight;
 
-    const chars   = '♥♡✿✦❤★愛LOVE♫✨💕0123456789';
+    const chars   = '♥♡✿✦❤★愛LOVE♫✨💕NANDHU1239;
     const fontSize = 15;
     let columns   = Math.floor(mWidth / fontSize);
     let drops     = Array(columns).fill(0).map(() => Math.random() * -80);
@@ -305,7 +305,7 @@
             pts.push({ x: x * scale, y: y * scale, z });
         }
         // "I Love You" text overlay in the heart centre
-        const textPts = getOffscreenPoints('I Love You', 0.42);
+        const textPts = getOffscreenPoints('I LOVE YOU MR NANDHU', 0.42);
         for (let i = 0; i < textPts.length && i < pts.length; i++) {
             pts[i] = textPts[i];
         }
